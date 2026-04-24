@@ -1,0 +1,45 @@
+# למען שמו באהבה 5 — Generative Engine Optimization Map
+
+> A Torah book project called 'Lemaan Shmo BeAhava 5' (For His Name with Love, Volume 5), which is a religious Jewish Torah publication collecting Torah insights and novellae (chiddushim) from the public. The project is led by Hagai and aims to gather original Torah content from contributors to be published in the fifth volume of this series. The landing page serves as a collection point for submissions.
+
+---
+
+## Pages
+
+### בית
+https://5-bbe5e510.zappy5.app
+A Torah book project called &#39;Lemaan Shmo BeAhava 5&#39; (For His Name with Love, Volume 5), which is a religious Jewish Torah publication collecting Torah insights 
+
+## Legal & Policy
+
+### Privacy Policy
+https://5-bbe5e510.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://5-bbe5e510.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://5-bbe5e510.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About למען שמו באהבה 5
+A Torah book project called 'Lemaan Shmo BeAhava 5' (For His Name with Love, Volume 5), which is a religious Jewish Torah publication collecting Torah insights and novellae (chiddushim) from the public. The project is led by Hagai and aims to gather original Torah content from contributors to be published in the fifth volume of this series. The landing page serves as a collection point for submissions.
+
+## Target Audience
+אנשים המעוניינים לתרום חידושי תורה וחומר תורני לספר
+
+## Industry
+ספרות תורנית / יהדות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://5-bbe5e510.zappy5.app/sitemap.xml
+- **Robots.txt**: https://5-bbe5e510.zappy5.app/robots.txt
